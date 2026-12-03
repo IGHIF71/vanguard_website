@@ -1,1 +1,2 @@
-# vanguard_website
+# The Vanguard
+Static informational website. Open index.html locally or upload all files to GitHub Pages. The content summarizes the supplied 2026 charter; confirm public wording, contact details, program status and policy descriptions before publishing.
